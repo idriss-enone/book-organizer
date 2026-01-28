@@ -45,5 +45,7 @@ function sortByYear(book1,book2){
 
 
 let filteredBooks = books.filter(book => Number(book.releaseYear) <= 1950);
+console.log(filteredBooks)
 
-filteredBooks.sort(sortByYear)
+filteredBooks.sort(sortByYear);
+console.log(filteredBooks)
