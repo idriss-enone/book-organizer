@@ -40,3 +40,15 @@ const books = [
     releaseYear: 1925
   }
 ];
+
+function sortByYear(book1,book2){
+    if(book1.releaseYear < book2.releaseYear){
+        return -1;
+    }
+    else if(book1.releaseYear > book2.releaseYear){
+        return 1;
+    }
+    else if(book1.releaseYear === book2.releaseYear){
+        return 0;
+    }
+}
