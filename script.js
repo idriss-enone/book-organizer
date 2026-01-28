@@ -52,3 +52,6 @@ function sortByYear(book1,book2){
         return 0;
     }
 }
+
+
+let filteredBooks = books.filter(book => Number(book.releaseYear) <= 1950);
