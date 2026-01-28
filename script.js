@@ -14,16 +14,6 @@ const books = [
     authorName: "Albert Camus",
     releaseYear: 1942
   },
-   {
-    title: "Le Petit Prince",
-    authorName: "Antoine de Saint-Exupéry",
-    releaseYear: 1943
-  },
-  {
-    title: "1984",
-    authorName: "George Orwell",
-    releaseYear: 1949
-  },
   {
     title: "Harry Potter",
     authorName: "J.K. Rowling",
@@ -55,3 +45,5 @@ function sortByYear(book1,book2){
 
 
 let filteredBooks = books.filter(book => Number(book.releaseYear) <= 1950);
+
+filteredBooks.sort(sortByYear)
