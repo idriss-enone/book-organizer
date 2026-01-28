@@ -21,6 +21,37 @@ Ce projet a été réalisé dans le cadre d’un exercice visant à pratiquer :
 
 ---
 
+
+## Exemples 
+
+Après l’exécution du script avec Node.js, le programme affiche les résultats suivants dans la console.
+
+- **Livres filtrés (≤ 1950)**
+
+```js
+[
+  { title: "Le Petit Prince", authorName: "Antoine de Saint-Exupéry", releaseYear: 1943 },
+  { title: "1984", authorName: "George Orwell", releaseYear: 1949 },
+  { title: "L'Étranger", authorName: "Albert Camus", releaseYear: 1942 },
+  { title: "The Great Gatsby", authorName: "F. Scott Fitzgerald", releaseYear: 1925 }
+]
+```
+
+- **Livres triés par année (ordre croissant)**
+
+```js
+[
+  { title: "The Great Gatsby", authorName: "F. Scott Fitzgerald", releaseYear: 1925 },
+  { title: "L'Étranger", authorName: "Albert Camus", releaseYear: 1942 },
+  { title: "Le Petit Prince", authorName: "Antoine de Saint-Exupéry", releaseYear: 1943 },
+  { title: "1984", authorName: "George Orwell", releaseYear: 1949 }
+]
+
+```
+
+
+---
+
 ## Technologies utilisées
 
 | Technologie | Description |
